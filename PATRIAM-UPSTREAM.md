@@ -1,5 +1,14 @@
 # Patriam upstream integration
 
+November 29, 2026: official main through `3175f326` (three commits) updates the
+upstream release and its Medieval Factions 11.0.0 compatibility citation. The fork
+keeps the published `0.12.1-SNAPSHOT-8-8-2026` identity and the stable Patriam MF
+contract. The v1.3.0 release notes describe opt-out changes already present in the
+previously reviewed upstream source. This fork omits reporting entirely.
+`ConfigServiceTest`, `FiefsLifecycleTest` and `StorageServiceTest` cover strict
+startup and unchanged invalid files, atomic command writes and fief/claim storage
+admission. No command, permission, operator config or runtime code changed.
+
 November 19, 2026: official main through fe413ef (15 incoming commits since the
 November 2 review) is integrated. Keep the existing published API coordinate, stable MF
 integration and operator schema. Usage-reporting code/config/tests remain excluded: this
