@@ -1,5 +1,13 @@
 # Patriam upstream integration
 
+December 5, 2026: official main through `2c462ec7` (one commit) adds Maven HTTP
+retry settings to all three workflows. The build keeps its existing explicit Maven
+cache, which excludes the locally rebuilt MedievalFactions API and restores before
+publishing that dependency. Upstream setup-java caching would duplicate that cache
+and weaken its exclusion, so it is not added to the build workflow. The upstream-only
+dev-release job accepts the compatible cache setting. Runtime, plugin version,
+permissions, schema and dependency coordinates are unchanged.
+
 November 29, 2026: official main through `3175f326` (three commits) updates the
 upstream release and its Medieval Factions 11.0.0 compatibility citation. The fork
 keeps the published `0.12.1-SNAPSHOT-8-8-2026` identity and the stable Patriam MF
