@@ -278,5 +278,13 @@
                 <skipTests>true</skipTests>
             </properties>
         </profile>
+        <profile>
+            <id>paper-26.4</id>
+            <properties>
+                <paper.version>26.4.build.58-alpha</paper.version>
+                <!-- MockBukkit remains pinned to the default 26.1.2 API. -->
+                <skipTests>true</skipTests>
+            </properties>
+        </profile>
     </profiles>
 </project>
